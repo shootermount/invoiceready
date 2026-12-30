@@ -8,7 +8,7 @@ this data is incomplete, and fixing it means writing to customers one by one.
 InvoiceReady finds the problems, asks the customers, reads their replies and proposes corrections.
 **A person approves every change.**
 
-**[Watch the 2-minute demo video](docs/demo.mp4)**
+**[Watch the 2-minute demo video] https://drive.google.com/file/d/17Zrt7CLV5-UnJdDZFAbUYshZKBUJJgCB/view?usp=sharing**
 
 In the demo, 20 of 100 customers have problems. The agent brings 17 of them to a ready-to-approve correction and hands
 3 to a person. Readiness goes from **80% to 97%**.
