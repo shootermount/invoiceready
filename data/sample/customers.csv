@@ -1,0 +1,101 @@
+﻿customer_id,name_en,name_ar,trn,tin,country_code,emirate,city,address,email
+C001,Zadushir Point Building Materials LLC,زادوشير بوينت لمواد البناء ذ.م.م,999798751666103,9997987516,AE,Abu Dhabi,Al Ain,"Office 2111, Sample Building 58, Demo Street",accounts@zadushir.example
+C002,Lijurin Gulf Consultancy LLC,ليجورين الخليج للاستشارات ذ.م.م,999156117630103,9991561176,AE,Dubai,Dubai,"Office 1008, Sample Building 52, Demo Street",accounts@lijurin.example
+C003,Ghawagham Printing LLC,غاواغام للطباعة ذ.م.م,999513728467903,9995137284,AE,Abu Dhabi,Al Ain,"Office 2483, Sample Building 48, Demo Street",accounts@ghawagham.example
+C004,Veghajux Gulf Interior Design LLC,فيغاجوكس الخليج للتصميم الداخلي ذ.م.م,999928573554303,9999285735,AE,Fujairah,Fujairah,"Office 1509, Sample Building 55, Demo Street",accounts@veghajux.example
+C005,Kafafam Star Printing FZCO,كافافام ستار للطباعة ش.م.ح,999554975736003,9995549757,AE,Umm Al Quwain,Umm Al Quwain,"Office 1959, Sample Building 35, Demo Street",accounts@kafafam.example
+C006,Kafafam Star Building Materials LLC,كافافام ستار لمواد البناء ذ.م.م,999421785323603,9994217853,AE,Sharjah,Sharjah,"Office 595, Sample Building 25, Demo Street",accounts@kafafam.example
+C007,Linoghan Gulf Medical Equipment FZCO,لينوغان الخليج للمعدات الطبية ش.م.ح,999200579576003,9992005795,AE,Ajman,Ajman,"Office 2295, Sample Building 24, Demo Street",accounts@linoghan.example
+C008,Kamishil Furniture LLC,كاميشيل للأثاث ذ.م.م,999363033175603,9993630331,AE,Abu Dhabi,Al Ain,"Office 2084, Sample Building 36, Demo Street",accounts@kamishil.example
+C009,Noyeshi Contracting LLC,نويشي للمقاولات ذ.م.م,999474793010203,9994747930,AE,Umm Al Quwain,Umm Al Quwain,"Office 896, Sample Building 38, Demo Street",accounts@noyeshi.example
+C010,Qadutar Foodstuff Trading FZCO,قادوتار لتجارة المواد الغذائية ش.م.ح,999605457918303,9996054579,AE,Abu Dhabi,Al Ain,"Office 1339, Sample Building 2, Demo Street",accounts@qadutar.example
+C011,Yedorir Interior Design LLC,يدورير للتصميم الداخلي ذ.م.م,999212370928003,9992123709,AE,Umm Al Quwain,Umm Al Quwain,"Office 287, Sample Building 7, Demo Street",accounts@yedorir.example
+C012,Nolighax Bridge Maintenance FZE,نوليغاكس الجسر للصيانة م.م.ح,999490123971403,9994901239,AE,Umm Al Quwain,Umm Al Quwain,"Office 618, Sample Building 63, Demo Street",accounts@nolighax.example
+C013,Lushilur Industries LLC,لوشيلور للصناعات ذ.م.م,999020577958703,9990205779,AE,Dubai,Dubai,"Office 1265, Sample Building 61, Demo Street",accounts@lushilur.example
+C014,Lushilur Foodstuff Trading LLC,لوشيلور لتجارة المواد الغذائية ذ.م.م,999738984034803,9997389840,AE,Fujairah,Fujairah,"Office 856, Sample Building 7, Demo Street",accounts@lushilur.example
+C015,Talusol Star Building Materials LLC,تالوسول ستار لمواد البناء ذ.م.م,999801496511603,9998014965,AE,Sharjah,Sharjah,"Office 368, Sample Building 52, Demo Street",accounts@talusol.example
+C016,Yejuhun Printing LLC,يجوهون للطباعة ذ.م.م,999124289259003,9991242892,UAE,Fujairah,Fujairah,"Office 2679, Sample Building 7, Demo Street",accounts@yejuhun.example
+C017,Yeduka Foodstuff Trading LLC,يدوكا لتجارة المواد الغذائية ذ.م.م,999250312083003,9992503120,AE,Abu Dhabi,Abu Dhabi,"Office 2406, Sample Building 39, Demo Street",accounts@yeduka.example
+C018,Karajur Foodstuff Trading FZCO,كاراجور لتجارة المواد الغذائية ش.م.ح,999416395312103,9994163953,AE,Dubai,Dubai,,accounts@karajur.example
+C019,Sokawax Consultancy LLC,سوكاواكس للاستشارات ذ.م.م,999876731238903,9998767312,AE,Abu Dhabi,Al Ain,"Office 1946, Sample Building 57, Demo Street",accounts@sokawax.example
+C020,Faveqam Interior Design LLC,فافيقام للتصميم الداخلي ذ.م.م,999987381343903,9999873813,AE,Sharjah,Sharjah,"Office 1351, Sample Building 73, Demo Street",accounts@faveqam.example
+C021,Faratan Line Contracting LLC,فاراتان لاين للمقاولات ذ.م.م,999166486397003,9991664863,AE,Dubai,Dubai,"Office 952, Sample Building 28, Demo Street",accounts@faratan.example
+C022,Moqalur Industries LLC,موقالور للصناعات ذ.م.م,999136209916003,9991362099,AE,Sharjah,Sharjah,"Office 1083, Sample Building 23, Demo Street",accounts@moqalur.example
+C023,Moqalur Logistics LLC,موقالور للخدمات اللوجستية ذ.م.م,999125937916003,9991259379,AE,Umm Al Quwain,Umm Al Quwain,"Office 111, Sample Building 53, Demo Street",accounts@moqalur.example
+C024,Qadughar Maintenance FZCO,قادوغار للصيانة ش.م.ح,,9999962498,AE,Fujairah,Fujairah,"Office 1293, Sample Building 5, Demo Street",accounts@qadughar.example
+C025,Basoban Star Interior Design LLC,باسوبان ستار للتصميم الداخلي ذ.م.م,999483359772303,9994833597,AE,Abu Dhabi,Al Ain,"Office 1259, Sample Building 59, Demo Street",accounts@basoban.example
+C026,Litazan Trading LLC,ليتازان للتجارة ذ.م.م,,,AE,Dubai,Dubai,"Office 1184, Sample Building 76, Demo Street",accounts@litazan.example
+C027,Domosor Bridge Technical Services LLC,دوموسور الجسر للخدمات الفنية ذ.م.م,999713264811703,9997132648,AE,Abu Dhabi,Al Ain,"Office 2331, Sample Building 29, Demo Street",accounts@domosor.example
+C028,Tanejur Point Travel and Tourism LLC,تانيجور بوينت للسفر والسياحة ذ.م.م,999445657384603,9994456573,,Abu Dhabi,Abu Dhabi,"Office 683, Sample Building 10, Demo Street",accounts@tanejur.example
+C029,Tanejur Point Furniture LLC,تانيجور بوينت للأثاث ذ.م.م,999278372281103,9992783722,AE,Dubai,Dubai,"Office 1360, Sample Building 77, Demo Street",accounts@tanejur.example
+C030,Rimidux Building Materials LLC,ريميدوكس لمواد البناء ذ.م.م,999736777212703,9997367772,AE,Sharjah,Sharjah,"Office 2020, Sample Building 39, Demo Street",accounts@rimidux.example
+C031,Qabalul Bridge Cleaning Services FZE,قابالول الجسر لخدمات التنظيف م.م.ح,999456753351203,9994567533,AE,Ras Al Khaimah,Ras Al Khaimah,"Office 2312, Sample Building 64, Demo Street",accounts@qabalul.example
+C032,Baqakan Industries FZE,باقاكان للصناعات م.م.ح,999134959061203,9991349590,AE,Fujairah,Fujairah,"Office 264, Sample Building 56, Demo Street",accounts@baqakan.example
+C033,Tavejul Maintenance FZCO,تافيجول للصيانة ش.م.ح,999420047602603,9994200476,AE,Ajman,Ajman,"Office 475, Sample Building 30, Demo Street",accounts@tavejul.example
+C034,Mizamix Printing LLC,ميزاميكس للطباعة ذ.م.م,999452164459003,9994521644,AE,Dubai,Dubai,"Office 265, Sample Building 23, Demo Street",accounts@mizamix.example
+C035,Lunorar Industries LLC,لونورار للصناعات ذ.م.م,999870676866703,9998706768,AE,Fujairah,,,accounts@lunorar.example
+C036,Lulirar Consultancy FZCO,لوليرار للاستشارات ش.م.ح,999982020144603,9999820201,AE,Abu Dhabi,Abu Dhabi,"Office 2701, Sample Building 63, Demo Street",accounts@lulirar.example
+C037,Risomor Star Cleaning Services LLC,ريسومور ستار لخدمات التنظيف ذ.م.م,999788546535603,9997885465,AE,Dubai,Dubai,"Office 1773, Sample Building 43, Demo Street",accounts@risomor.example
+C038,Lihurim Point Consultancy LLC,ليهوريم بوينت للاستشارات ذ.م.م,999175489487803,9991754894,AE,,Ajman,"Office 759, Sample Building 43, Demo Street",accounts@lihurim.example
+C039,Noyeghax Bridge Electronics LLC,نويغاكس الجسر للإلكترونيات ذ.م.م,999831259029503,9998312590,AE,Ras Al Khaimah,Ras Al Khaimah,"Office 2814, Sample Building 52, Demo Street",accounts@noyeghax.example
+C040,Badomon Building Materials LLC,بادومون لمواد البناء ذ.م.م,999061567546503,9990615675,AE,Umm Al Quwain,Umm Al Quwain,"Office 461, Sample Building 41, Demo Street",accounts@badomon.example
+C041,Soshilux Cleaning Services LLC,سوشيلوكس لخدمات التنظيف ذ.م.م,999542363411803,9995423634,AE,Sharjah,Sharjah,"Office 1756, Sample Building 66, Demo Street",accounts@soshilux.example
+C042,Baqaghax Consultancy LLC,باقاغاكس للاستشارات ذ.م.م,999910320947303,9999103209,AE,Dubai,Dubai,"Office 1793, Sample Building 7, Demo Street",accounts@baqaghax.example
+C043,Yekalux Star Industries LLC,يكالوكس ستار للصناعات ذ.م.م,999869796937003,9998697969,AE,Abu Dhabi,Al Ain,"Office 2651, Sample Building 64, Demo Street",accounts@yekalux.example
+C044,Hunoghax Point Foodstuff Trading LLC,هونوغاكس بوينت لتجارة المواد الغذائية ذ.م.م,999086590120803,9990865901,AE,Fujairah,Fujairah,"Office 1194, Sample Building 71, Demo Street",accounts@hunoghax.example
+C045,Rimowal Trading LLC,ريمووال للتجارة ذ.م.م,999483232744803,9994832327,AE,Abu Dhabi,Abu Dhabi,"Office 2086, Sample Building 16, Demo Street",accounts@rimowal.example
+C046,Washive Travel and Tourism LLC,واشيفي للسفر والسياحة ذ.م.م,999401474572603,9994014745,AE,Dubai,Dubai,"Office 749, Sample Building 40, Demo Street",accounts@washive.example
+C047,Moghalum Palm Industries LLC,موغالوم النخلة للصناعات ذ.م.م,999022941956503,9990229419,AE,Umm Al Quwain,Umm Al Quwain,"Office 1772, Sample Building 12, Demo Street",accounts@moghalum.example
+C048,Rirafan Technical Services LLC,ريرافان للخدمات الفنية ذ.م.م,999190356147203,9991903561,AE,Abu Dhabi,Al Ain,"Office 582, Sample Building 20, Demo Street",accounts@rirafan.example
+C049,Faqajum Cleaning Services FZE,فاقاجوم لخدمات التنظيف م.م.ح,999489662452103,9994896624,AE,Fujairah,Fujairah,"Office 1220, Sample Building 54, Demo Street",accounts@faqajum.example
+C050,Juzave Travel and Tourism FZE,جوزافي للسفر والسياحة م.م.ح,999792253324903,9997922533,AE,Fujairah,Fujairah,"Office 1971, Sample Building 71, Demo Street",accounts@juzave.example
+C051,Shiveghan Trading FZE,شيفيغان للتجارة م.م.ح,999643550519503,9996435505,AE,Abu Dhabi,Abu Dhabi,"Office 2556, Sample Building 66, Demo Street",accounts@shiveghan.example
+C052,Nobafax Cleaning Services LLC,نوبافاكس لخدمات التنظيف ذ.م.م,999117121828203,9991171282,AE,Abu Dhabi,Abu Dhabi,"Office 1800, Sample Building 44, Demo Street",accounts@nobafax.example
+C053,Midoshin Foodstuff Trading LLC,ميدوشين لتجارة المواد الغذائية ذ.م.م,999448241384003,9994482413,AE,Umm Al Quwain,Umm Al Quwain,"Office 111, Sample Building 37, Demo Street",accounts@midoshin.example
+C054,Yeqadon Palm Logistics LLC,يقادون النخلة للخدمات اللوجستية ذ.م.م,999984718059303,9999847180,AE,Sharjah,Sharjah,"Office 2804, Sample Building 63, Demo Street",accounts@yeqadon.example
+C055,Yeqadon Palm Foodstuff Trading LLC,يقادون النخلة لتجارة المواد الغذائية ذ.م.م,999749182255103,9997491822,AE,Abu Dhabi,Abu Dhabi,"Office 2084, Sample Building 45, Demo Street",accounts@yeqadon.example
+C056,Juhuson Technical Services LLC,جوهوسون للخدمات الفنية ذ.م.م,999925963778103,9999259637,AE,Ajman,Ajman,"Office 2326, Sample Building 49, Demo Street",accounts@juhuson.example
+C057,Zasoqa Technical Services LLC,زاسوقا للخدمات الفنية ذ.م.م,999539852889003,9995398528,AE,Fujairah,Fujairah,"Office 873, Sample Building 31, Demo Street",accounts@zasoqa.example
+C058,Zasoqa Furniture FZCO,زاسوقا للأثاث ش.م.ح,999391852787603,9993918527,AE,Ras Al Khaimah,Ras Al Khaimah,"Office 1783, Sample Building 6, Demo Street",accounts@zasoqa.example
+C059,Yekadux Travel and Tourism LLC,يكادوكس للسفر والسياحة ذ.م.م,999793522472203,9997935224,AE,Ajman,Ajman,"Office 1662, Sample Building 50, Demo Street",accounts@yekadux.example
+C060,Qalunol Maintenance LLC,قالونول للصيانة ذ.م.م,999831023598703,9998310235,AE,Abu Dhabi,Abu Dhabi,"Office 252, Sample Building 17, Demo Street",accounts@qalunol.example
+C061,Huliral General Trading LLC,هوليرال للتجارة العامة ذ.م.م,999990158433903,9999901584,AE,Umm Al Quwain,Umm Al Quwain,"Office 512, Sample Building 57, Demo Street",accounts@huliral.example
+C062,Julihu Bridge Printing LLC,جوليهو الجسر للطباعة ذ.م.م,999882399493203,9998823994,AE,Dubai,Dubai,"Office 1972, Sample Building 2, Demo Street",accounts@julihu.example
+C063,Duveyen Point Interior Design FZE,دوفيين بوينت للتصميم الداخلي م.م.ح,999687829989103,9996878299,AE,Abu Dhabi,Abu Dhabi,"Office 2782, Sample Building 20, Demo Street",accounts@duveyen.example
+C064,Duveyen Point Contracting LLC,دوفيين بوينت للمقاولات ذ.م.م,999787674580003,9997876745,AE,Dubai,Dubai,"Office 1186, Sample Building 44, Demo Street",accounts@duveyen.example
+C065,Noluzan Bridge Contracting LLC,نولوزان الجسر للمقاولات ذ.م.م,999134746787203,9991347467,AE,Ras Al Khaimah,Ras Al Khaimah,"Office 1446, Sample Building 69, Demo Street",accounts@noluzan.example
+C066,Ghaghamil Electronics LLC,غاغاميل للإلكترونيات ذ.م.م,99953126926410,9995312692,AE,Ras Al Khaimah,Ras Al Khaimah,,accounts@ghaghamil.example
+C067,Kajutar Consultancy LLC,كاجوتار للاستشارات ذ.م.م,99911479092400,9991147909,AE,Dubai,Dubai,"Office 2686, Sample Building 37, Demo Street",accounts@kajutar.example
+C068,Kabalul Industries LLC,كابالول للصناعات ذ.م.م,999151631344403,9991516313,AE,Abu Dhabi,Al Ain,"Office 504, Sample Building 13, Demo Street",accounts@kabalul.example
+C069,Hudusol Industries FZE,هودوسول للصناعات م.م.ح,999279113771003,9992791137,AE,Fujairah,Fujairah,"Office 1327, Sample Building 4, Demo Street",accounts@hudusol.example
+C070,Hudusol Printing LLC,هودوسول للطباعة ذ.م.م,999544210381O03,9995442103,AE,Dubai,Dubai,"Office 330, Sample Building 38, Demo Street",accounts@hudusol.example
+C071,Tawashim Cleaning Services LLC,تاواشيم لخدمات التنظيف ذ.م.م,999628878944103,9996288789,AE,Ajman,Ajman,"Office 697, Sample Building 32, Demo Street",accounts@tawashim.example
+C072,Gharatax Line Contracting LLC,غاراتاكس لاين للمقاولات ذ.م.م,999691308157903,9996913081,AE,Umm Al Quwain,Umm Al Quwain,"Office 2893, Sample Building 24, Demo Street",accounts@gharatax.example
+C073,Mighalu Bridge Travel and Tourism LLC,ميغالو الجسر للسفر والسياحة ذ.م.م,999293717608003,9992937176,AE,Abu Dhabi,Abu Dhabi,"Office 2597, Sample Building 49, Demo Street",accounts@mighalu.example
+C074,Jurinol General Trading LLC,جورينول للتجارة العامة ذ.م.م,999834947093403,9998349470,AE,Abu Dhabi,Al Ain,"Office 2489, Sample Building 19, Demo Street",accounts@jurinol.example
+C075,Jurinol Maintenance LLC,جورينول للصيانة ذ.م.م,999773681165303,9997736811,AE,Abu Dhabi,Al Ain,"Office 1141, Sample Building 59, Demo Street",accounts@jurinol.example
+C076,Juqadu Cleaning Services LLC,جوقادو لخدمات التنظيف ذ.م.م,999015766292003,,AE,Sharjah,Sharjah,"Office 2006, Sample Building 37, Demo Street",accounts@juqadu.example
+C077,Juqadu Transport LLC,جوقادو للنقل ذ.م.م,999265039107503,9992650391,AE,Umm Al Quwain,Umm Al Quwain,"Office 1910, Sample Building 45, Demo Street",accounts@juqadu.example
+C078,Yeyemi Bridge Electronics FZCO,ييمي الجسر للإلكترونيات ش.م.ح,999711872270603,9997118722,AE,Sharjah,Sharjah,"Office 1125, Sample Building 59, Demo Street",accounts@yeyemi.example
+C079,Milili Point Travel and Tourism LLC,ميليلي بوينت للسفر والسياحة ذ.م.م,999334230639303,9993342306,AE,Sharjah,Sharjah,"Office 2080, Sample Building 14, Demo Street",accounts@milili.example
+C080,Verishil Bridge Interior Design LLC,فيريشيل الجسر للتصميم الداخلي ذ.م.م,999639823158503,9996398231,AE,Abu Dhabi,Al Ain,"Office 1571, Sample Building 74, Demo Street",accounts@verishil.example
+C081,Verishil Bridge Industries LLC,فيريشيل الجسر للصناعات ذ.م.م,999495315002203,9994953150,AE,Sharjah,Sharjah,"Office 2797, Sample Building 51, Demo Street",accounts@verishil.example
+C082,Shimonen Trading LLC,شيمونين للتجارة ذ.م.م,999013586157903,9990135861,AE,Sharjah,Sharjah,"Office 301, Sample Building 78, Demo Street",accounts@shimonen.example
+C083,Wamonen General Trading FZCO,وامونين للتجارة العامة ش.م.ح,999480154179403,9994801541,AE,Fujairah,Fujairah,"Office 1043, Sample Building 78, Demo Street",accounts@wamonen.example
+C084,Zahulur Point Building Materials LLC,زاهولور بوينت لمواد البناء ذ.م.م,999367428665103,9993674286,AE,Ajman,Ajman,"Office 879, Sample Building 80, Demo Street",accounts@zahulur.example
+C085,Baghashix Line Building Materials LLC,باغاشيكس لاين لمواد البناء ذ.م.م,999229477464303,9992294774,AE,Sharjah,Sharjah,"Office 498, Sample Building 6, Demo Street",accounts@baghashix.example
+C086,Rakalin Maintenance LLC,راكالين للصيانة ذ.م.م,999739578503403,9997395785,AE,Sharjah,Sharjah,"Office 2474, Sample Building 47, Demo Street",accounts@rakalin.example
+C087,Moligha Point Medical Equipment FZE,موليغا بوينت للمعدات الطبية م.م.ح,999151218793103,9991512187,AE,Abu Dhabi,Abu Dhabi,"Office 1309, Sample Building 42, Demo Street",accounts@moligha.example
+C088,Lirifam Furniture LLC,ليريفام للأثاث ذ.م.م,999294675120503,9992946751,AE,Ras Al Khaimah,Ras Al Khaimah,"Office 642, Sample Building 70, Demo Street",accounts@lirifam.example
+C089,Zajunen Furniture LLC,زاجونين للأثاث ذ.م.م,999890622451303,9998906224,AE,Ajman,Ajman,"Office 1217, Sample Building 22, Demo Street",accounts@zajunen.example
+C090,Ghalujur Foodstuff Trading LLC,غالوجور لتجارة المواد الغذائية ذ.م.م,999808406599003,9998084065,AE,Sharjah,Sharjah,"Office 1309, Sample Building 44, Demo Street",accounts@ghalujur.example
+C091,Ghalujur Transport LLC,غالوجور للنقل ذ.م.م,999785729698603,9997857296,AE,Dubai,Dubai,"Office 409, Sample Building 19, Demo Street",accounts@ghalujur.example
+C092,Tamoshil Bridge Maintenance LLC,تاموشيل الجسر للصيانة ذ.م.م,999666745899003,9996667458,AE,Abu Dhabi,Al Ain,"Office 2383, Sample Building 47, Demo Street",accounts@tamoshil.example
+C093,Dovener Foodstuff Trading LLC,دوفينير لتجارة المواد الغذائية ذ.م.م,999661986201403,9996619862,AE,Dubai,Dubai,"Office 1184, Sample Building 69, Demo Street",accounts@dovener.example
+C094,Dovener Interior Design FZE,دوفينير للتصميم الداخلي م.م.ح,,,AE,Dubai,Dubai,"Office 2856, Sample Building 34, Demo Street",accounts@dovener.example
+C095,Sonomor Transport LLC,سونومور للنقل ذ.م.م,999623229311003,9996232293,AE,Ras Al Khaimah,Ras Al Khaimah,"Office 2865, Sample Building 30, Demo Street",accounts@sonomor.example
+C096,TRANSPORT GHAL LLC,غالوجور للنقل ذ.م.م,,,AE,Dubai,Dubai,"Office 409, Sample Building 19, Demo Street",accounts@ghalujur.example
+C097,Printing Mizamix LLC,ميزاميكس للطباعة ذ.م.م,99945216445900,9994521644,AE,Dubai,Dubai,"Office 265, Sample Building 23, Demo Street",accounts@mizamix.example
+C098,Gharatax Line Contracting L.L.C.,غاراتاكس لاين للمقاولات ذ.م.م,999691308157903,9996913081,AE,Umm Al Quwain,Umm Al Quwain,,accounts@gharatax.example
+C099,YEKADUX TRAVEL AND TOURI LLC,يكادوكس للسفر والسياحة ذ.م.م,999793522472203,9997935224,UAE,Ajman,Ajman,"Office 1662, Sample Building 50, Demo Street",accounts@yekadux.example
+C100,Noyeghax Bridge Elect L L C,نويغاكس الجسر للإلكترونيات ذ.م.م,999831259029503,9998312500,AE,Ras Al Khaimah,Ras Al Khaimah,"Office 2814, Sample Building 52, Demo Street",accounts@noyeghax.example

@@ -1,0 +1,11 @@
+# Simplified subset of the data needed for UAE e-invoicing.
+# This is NOT a full PINT AE validation.
+country_code: AE
+trn_length: 15
+tin_length: 10          # TIN = first 10 digits of the TRN
+
+customer:
+  required: [name_en, trn, tin, country_code, emirate, city, address]
+invoice:
+  required: [invoice_number, issue_date, currency, subtotal, vat, total]
+  amounts: [subtotal, vat, total]
