@@ -6,7 +6,7 @@ edits customer or invoice data: only approve() and manual_fix(), called by a per
 from . import db, inbox, llm
 from .parser import needs_person, parse_reply
 from .service import Conflict, get_customer, get_invoices, sync_issues, validate_all
-from .templates import INTRO, build_message
+from .templates import INTRO, KEEP, build_message
 from .validation import Issue, parse_amount, valid_trn
 
 MAX_ATTEMPTS = 2  # first request plus one follow-up or reminder
@@ -103,7 +103,7 @@ def _on_found(con, cid, case):
 
 
 def _draft(con, cid, kind, issues, reason, remarks=()):
-    intro = llm.polish_intro(INTRO[kind][0])
+    intro = llm.polish_intro(INTRO[kind][0], KEEP[kind])
     en, ar = build_message(kind, get_customer(con, cid), issues, _numbers(con, cid), remarks, intro)
     con.execute("INSERT INTO messages (customer_id, direction, kind, body_en, body_ar, status, source, created_at) "
                 "VALUES (?,'out',?,?,?,'draft',?,?)", (cid, kind, en, ar, "llm" if intro else "template", db.now()))
@@ -180,7 +180,7 @@ def _propose(con, cid: str, text: str) -> list[str]:
         else:
             ignored.append(field)
     missed = [f for (t, _, f) in allowed if t == "customer" and ("customer", cid, f) not in values]
-    if missed:
+    if missed and not parsed:  # the model is only a fallback for replies the parser cannot read
         for field, value in llm.extract_fields(text, missed).items():
             values[("customer", cid, field)] = (value, "llm")
     if ignored:

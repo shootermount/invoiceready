@@ -24,6 +24,9 @@ INTRO = {
                  "تذكير ودي: لم نستلم بعد البيانات المذكورة أدناه."),
 }
 
+# A word the local LLM must keep when it rewords the English opening.
+KEEP = {"request": "e-invoicing", "follow_up": "details", "reminder": "reminder"}
+
 
 def _item(issue: Issue, invoice_numbers: dict[str, str]) -> tuple[str, str]:
     en, ar = LABELS[issue.field]

@@ -119,8 +119,8 @@ Then open http://127.0.0.1:8000.
 
 **Local LLM (optional).** Without it the app uses templates and regular expressions. With [Ollama](https://ollama.com)
 running, `ollama pull llama3.2` is enough; the page footer shows whether the model is in use. It rewords the opening
-sentence of English messages and looks for values the parser missed. A value is accepted only if it appears in the
-reply. Settings: `OLLAMA_MODEL`, `OLLAMA_URL`, `INVOICEREADY_LLM=off`.
+sentence of English messages and reads replies the parser could not understand. A value is accepted only if it appears
+in the reply. Settings: `OLLAMA_MODEL`, `OLLAMA_URL`, `INVOICEREADY_LLM=off`.
 
 **Real trade names (optional).** Put the Dubai Pulse file at `data/raw/trade_name.csv`, run
 `python -m backend.trade_names` to see its columns, then train again. Only `trade_name_en` and `trade_name_ar` are
