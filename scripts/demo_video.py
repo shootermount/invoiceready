@@ -1,12 +1,13 @@
-"""Record the narrated demo video (Windows; needs Chrome, `pip install playwright imageio-ffmpeg`).
+"""Record the narrated demo video. Needs Chrome and
+`pip install playwright imageio-ffmpeg kokoro-onnx soundfile`.
 
     python scripts/demo_video.py demo.mp4
 
-Uses its own server and temporary database. Speech is made offline by Windows voices.
+Uses its own server and temporary database. Speech is made offline by the
+open Kokoro model: put kokoro.onnx and voices.bin (github.com/thewh1teagle/kokoro-onnx) in data/voice/.
 """
 import asyncio
 import base64
-import json
 import os
 import shutil
 import socket
@@ -22,7 +23,8 @@ import imageio_ffmpeg
 from playwright.async_api import async_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
-VOICE = os.getenv("DEMO_VOICE", "Microsoft Zira Desktop")
+VOICE = os.getenv("DEMO_VOICE", "af_heart")
+VOICE_DIR = ROOT / "data" / "voice"
 
 SAY = {
     "title": "InvoiceReady. An e-invoice needs correct customer data. In many companies that data is incomplete, "
@@ -96,13 +98,13 @@ END = (LOGO + "<h1>A person stays in control</h1><h2>github.com/shootermount/inv
 
 
 def make_speech(folder: Path) -> dict[str, float]:
-    (folder / "say.json").write_text(json.dumps(SAY), encoding="utf-8")
-    subprocess.run(["powershell", "-NoProfile", "-Command", f"""
-      Add-Type -AssemblyName System.Speech
-      $s = New-Object System.Speech.Synthesis.SpeechSynthesizer; $s.SelectVoice('{VOICE}'); $s.Rate = 0
-      $j = Get-Content '{folder}\\say.json' -Raw | ConvertFrom-Json
-      foreach ($p in $j.PSObject.Properties) {{ $s.SetOutputToWaveFile('{folder}\\' + $p.Name + '.wav'); $s.Speak($p.Value) }}
-      $s.Dispose()"""], check=True)
+    import soundfile
+    from kokoro_onnx import Kokoro
+
+    kokoro = Kokoro(str(VOICE_DIR / "kokoro.onnx"), str(VOICE_DIR / "voices.bin"))
+    for key, text in SAY.items():
+        samples, rate = kokoro.create(text, voice=VOICE, speed=1.0, lang="en-us")
+        soundfile.write(str(folder / f"{key}.wav"), samples, rate, subtype="PCM_16")
     lengths = {}
     for key in SAY:
         with wave.open(str(folder / f"{key}.wav")) as w:
@@ -137,7 +139,7 @@ class Recorder:
 
             async def __aexit__(self, *error):
                 if not error[0]:  # let the sentence finish
-                    left = recorder.marks[key] + recorder.lengths[key] + 0.55 - time.time()
+                    left = recorder.marks[key] + recorder.lengths[key] + 1.4 - time.time()
                     await asyncio.sleep(max(left, 0.2))
         return Scene()
 

@@ -8,3 +8,4 @@ data/raw/*
 data/*.db*
 backend/ml/artifacts/model.joblib
 .env
+data/voice/
